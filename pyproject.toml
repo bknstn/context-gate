@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "contextgate"
+version = "0.1.0"
+description = "Security gateway for AI agents"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = []
+
+[project.scripts]
+contextgate = "contextgate.cli:main"
+
+[tool.setuptools]
+packages = ["contextgate"]
